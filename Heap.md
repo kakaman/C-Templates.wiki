@@ -78,4 +78,44 @@ void const* get_heap_top(heap_t* heap);
 ```
 
 ## Location attribute and why it is necessary/useful:
-The location attribute allows the client to access an specific element in the heap given it's location. This is not originally supported in most heap implementations. But searching for a specific element is required in algorithms like Prim's MST. The action would be O(N) in the worst case with the standard heap implementation. With the location attribute attached to the input data, this action becomes a O(1) operation. Combined with Heapify Up/Down, it becomes O(LogN) at worst.
+The location attribute allows the client to access an specific element in the heap given it's location. This is not originally supported in most heap implementations. But searching for a specific element is required in algorithms like Prim's MST. The action would be O(N) in the worst case with the standard heap implementation. With the location attribute attached to the input data, this action becomes a O(1) operation. Combined with Heapify Up/Down, it becomes O(Log N) at worst.
+
+## Examples:
+
+###Construct a min_heap:
+
+```C
+int min_data(void const* left_void_ptr, void const* right_void_ptr)
+{
+    element_t* left_element = (element_t*) left_void_ptr;
+    element_t* right_element = (element_t*) right_void_ptr;
+    int left_weight = left_element->distance;
+    int right_weight = right_element->distance;
+
+    if(left_weight < right_weight)
+    {
+        return -1;
+    }
+
+    if(left_weight > right_weight)
+    {
+        return 1;
+    }
+
+    return 0;
+}
+```
+
+###Construct a max_heap:
+```C
+### Print function:
+
+```C
+void print_heap_data(void const* ptr)
+{
+    heap_data_t* data = (heap_data_t*) ptr;
+    printf("(%d, %s, %d)\n", data->key, data->value, data->heap_location);
+
+    return;
+}
+```
