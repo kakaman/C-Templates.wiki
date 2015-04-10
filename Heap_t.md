@@ -1,4 +1,4 @@
-# Heap Implementation Details:
+# Heap Implementation:
 This page discusses the particulars of my implementation of the heap data structure.
 My heap is originally based on the pseudocode written in the wikipedia article about [Heaps](http://en.wikipedia.org/wiki/Heap_(data_structure)).
 
