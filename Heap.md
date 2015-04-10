@@ -108,6 +108,24 @@ int min_data(void const* left_void_ptr, void const* right_void_ptr)
 
 ###Construct a max_heap:
 ```C
+int max_heap_data(void const* left_ptr, void const* right_ptr)
+{
+    heap_data_t* left = (heap_data_t*) left_ptr;
+    heap_data_t* right = (heap_data_t*) right_ptr;
+
+    if(left->key > right->key)
+    {
+        return -1;
+    }
+
+    if(left->key < right->key)
+    {
+        return 1;
+    }
+
+    return 0;
+}
+```
 ### Print function:
 
 ```C
@@ -117,5 +135,17 @@ void print_heap_data(void const* ptr)
     printf("(%d, %s, %d)\n", data->key, data->value, data->heap_location);
 
     return;
+}
+```
+
+### Find function:
+
+```C
+bool find_heap_data(void const* left_ptr, void const* right_ptr)
+{
+    heap_data_t* left = (heap_data_t*) left_ptr;
+    heap_data_t* right = (heap_data_t*) right_ptr;
+
+    return (left->key == right->key);
 }
 ```
