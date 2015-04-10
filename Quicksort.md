@@ -1,6 +1,6 @@
 # Quicksort Implementation:
 This page discusses the particulars of my implementation of the Quicksort data structure.
-My heap is originally based on the pseudocode written in the wikipedia article about [Quicksort](http://en.wikipedia.org/wiki/Quicksort).
+My quicksort algorithm is based on the one outlined in the wikipedia article about [Quicksort](http://en.wikipedia.org/wiki/Quicksort).
 
 ## The Quicksort structure
 ```C
