@@ -2,17 +2,23 @@
 ## Algorithms:
 
 ### Minimum Cut:
-* [Karger]
+* [Karger] (https://github.com/kakaman/C-Templates/wiki/Karger's-Algorithm)
 
 ### Minimum Spanning Tree:
-* [Prim]
-* [Kruskal]
+* [Prim] (https://github.com/kakaman/C-Templates/wiki/Prim's-Algorithm)
+* [Kruskal] (https://github.com/kakaman/C-Templates/wiki/Kruskal's-Algorithm)
 
 ### Shortest Path:
 * [Bellman-Ford] (https://github.com/kakaman/C-Templates/wiki/Bellman-Ford-Algorithm)
 * [Dijkstra] (https://github.com/kakaman/C-Templates/wiki/Dijkstra's-Algorithm)
 * [Floyd-Warshall] (https://github.com/kakaman/C-Templates/wiki/Floyd-Warshall-Algorithm)
 * [Johnson] (https://github.com/kakaman/C-Templates/wiki/Johnson's-Algorithm)
+
+### Sort:
+* [Heap] (https://github.com/kakaman/C-Templates/wiki/Heap)
+* [Quicksort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
+* [Mergesort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
+
 
 ## Data Structures:
 * [Bloom Filter] (https://github.com/kakaman/C-Templates/wiki/Bloom-Filter)
