@@ -1,4 +1,4 @@
-# C-Templates Home
+# C-Templates Table of Contents:
 ## Algorithms:
 
 ### Minimum Cut:
