@@ -2,26 +2,27 @@
 ## Algorithms:
 
 ### Minimum Cut:
-* Karger
+* [Karger]
 
 ### Minimum Spanning Tree:
-* Prim
-* Kruskal
+* [Prim]
+* [Kruskal]
 
 ### Shortest Path:
-* Bellman-Ford
-* Dijkstra
-* Floyd-Warshall
-* Johnson
+* [Bellman-Ford] (https://github.com/kakaman/C-Templates/wiki/Bellman-Ford-Algorithm)
+* [Dijkstra] (https://github.com/kakaman/C-Templates/wiki/Dijkstra's-Algorithm)
+* [Floyd-Warshall] (https://github.com/kakaman/C-Templates/wiki/Floyd-Warshall-Algorithm)
+* [Johnson] (https://github.com/kakaman/C-Templates/wiki/Johnson's-Algorithm)
 
 ## Data Structures:
-* Bloom Filter
-* Ctrie
-* Disjoint Sets
-* Dictionary
-* Queue
-* Heap
-* Hashtable
-* Graph
-* Quicksort
-* Mergesort
+* [Bloom Filter] (https://github.com/kakaman/C-Templates/wiki/Bloom-Filter)
+* [Ctrie] (https://github.com/kakaman/C-Templates/wiki/Ctrie)
+* [Disjoint Sets] (https://github.com/kakaman/C-Templates/wiki/Disjoint-Sets)
+* [Dictionary] (https://github.com/kakaman/C-Templates/wiki/Dictionary)
+* [Queue] (https://github.com/kakaman/C-Templates/wiki/Queue)
+* [Heap] (https://github.com/kakaman/C-Templates/wiki/Heap)
+* [Hashtable] (https://github.com/kakaman/C-Templates/wiki/Hashtable)
+* [Graph] (https://github.com/kakaman/C-Templates/wiki/Graph)
+* [Priority Queue] (https://github.com/kakaman/C-Templates/wiki/Priority-Queue)
+* [Quicksort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
+* [Mergesort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
