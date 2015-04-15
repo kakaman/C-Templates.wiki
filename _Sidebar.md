@@ -17,7 +17,7 @@
 ### Sort:
 * [Heap] (https://github.com/kakaman/C-Templates/wiki/Heap)
 * [Quicksort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
-* [Mergesort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
+* [Mergesort] (https://github.com/kakaman/C-Templates/wiki/Mergesort)
 
 
 ## Data Structures:
@@ -31,4 +31,4 @@
 * [Graph] (https://github.com/kakaman/C-Templates/wiki/Graph)
 * [Priority Queue] (https://github.com/kakaman/C-Templates/wiki/Priority-Queue)
 * [Quicksort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
-* [Mergesort] (https://github.com/kakaman/C-Templates/wiki/Quicksort)
+* [Mergesort] (https://github.com/kakaman/C-Templates/wiki/Mergesort)
