@@ -1,20 +1,20 @@
 # C-Templates Home
 ## Algorithms
 ### Minimum Cut
-* Karger
+    * Karger
 ### Minimum Spanning Tree
-* Prim
-* Kruskal
+    * Prim
+    * Kruskal
 ### Shortest Path
-* Bellman-Ford
-* Dijkstra
-* Floyd-Warshall
-* Johnson
+    * Bellman-Ford
+    * Dijkstra
+    * Floyd-Warshall
+    * Johnson
 ## Data Structures
-* Bloom Filter
-* Ctrie
-* Disjoint Sets
-* Dictionary
+    * Bloom Filter
+    * Ctrie
+    * Disjoint Sets
+    * Dictionary
 * Queue
 * Heap
 * Hashtable
