@@ -1,6 +1,6 @@
 # Floyd-Warshall Algorithm
 
-This is my implementaion of the Floyd-Warshall shortest path algorithm. It is based on the pseudocode written at the [Floys-Warshall] (http://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm) wikipedia page.
+This is my implementaion of the Floyd-Warshall shortest path algorithm. It is based on the pseudocode written at the [Floyd-Warshall] (http://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm) wikipedia page.
 My implementation is based on the [Graph] (https://github.com/kakaman/C-Templates/wiki/Graph) and [Disjoint Sets] (https://github.com/kakaman/C-Templates/wiki/Disjoint-Sets) data structures. 
 Descriptions for those can be found in their respective wiki pages.
 
