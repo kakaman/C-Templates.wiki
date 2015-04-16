@@ -1,5 +1,5 @@
 # Quicksort Implementation:
-This page discusses the particulars of my implementation of a Quicksort data structure.
+This page discusses the particulars of my [implementation] (https://github.com/kakaman/C-Templates/tree/master/Quicksort) of a Quicksort data structure.
 My quicksort algorithm is based on the one outlined in the wikipedia article about [Quicksort](http://en.wikipedia.org/wiki/Quicksort).
 
 ## The Quicksort structure
