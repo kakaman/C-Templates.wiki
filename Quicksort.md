@@ -91,16 +91,60 @@ int compute_median(qs_t* array, int min, int max)
 ```
 
 ## Partition:
-An important part of the Quicksort algorithm is the partitioning of the array of elements. Unlike Mergesort, quicksort creates 3 sub arrays in-place. It does not create extra arrays.
-
+After the pivot is chosen by compute_median, my partition function actually sorts the elements in the array using the pivot provided. As intended, it does this in-place; not requiring extra arrays/memory like Mergesort.
 ```C
-int partition(qs_t* array, int min, int max);
+int partition(qs_t* array, int min, int max)
+{
+    void* min_ptr = array->data[min];
+
+    int pivot_index = min + 1;
+    for (int j = min + 1; j <= max; j++)
+    {
+        void* temp = array->data[j];
+        int comp = array->compare(min_ptr, temp);
+        if (comp == 1)
+        {
+            void* temp = array->data[j];
+            array->data[j] = array->data[pivot_index];
+            array->data[pivot_index] = temp;
+            pivot_index++;
+        }
+    }
+
+    void* temp = array->data[min];
+    array->data[min] = array->data[pivot_index - 1];
+    array->data[pivot_index - 1] = temp;
+
+    return (pivot_index - 1);
+}
 ```
 
 ## Quicksort:
-Sorts the array based on quicksort properties.
+The function call that takes an array as an input along with the min and max indexes. It then computes a pivot using compute_median and sorts using partition. The resulting structure is sorted based on the compare function given by the client.
 ```C
-int quicksort(qs_t* array, int min, int max);
+int quicksort(qs_t* array, int min, int max)
+{
+    if (max < min || min > max || min == max)
+    {
+
+        return 0;
+    }
+
+    int comparisons = (max - min); // The number of comparisons is the size of the array.
+
+    int median = compute_median(array, min, max);
+
+    void* temp = array->data[min];
+    array->data[min] = array->data[median];
+    array->data[median] = temp;
+
+    int pivot = partition(array, min, max);
+
+    comparisons += quicksort(array, min, pivot - 1);
+    comparisons += quicksort(array, pivot + 1, max);
+
+    return comparisons;
+}
 ```
 
 ## Examples:
