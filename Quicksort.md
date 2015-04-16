@@ -61,12 +61,37 @@ void* quicksort_remove_end(qs_t* array)
 void* quicksort_remove_at(qs_t* array, int index);
 ```
 ## Compute Median:
-
+The most critical part of Quicksort is the choice of pivot (around which the array is sorted). The worst pivots would be choosing the either the smallest or largest element in the array. The best pivot would split the array of elements in half. Thus, the best pivot would be the median of the elements, but to find the actual median the array needs to be sorted first. A solution would be to take a random index as the pivot. I implemented the median-of-three version. I take three indexes and compare their elements. I choose the index whose element is the "median" (in between the other two elements) as the pivot. 
 ```C
 int compute_median(qs_t* array, int min, int max)
+{
+    int mid = min + (max - min) / 2;
+
+    void* min_ptr = array->data[min];
+    void* mid_ptr = array->data[mid];
+    void* max_ptr = array->data[max];
+
+    int min_mid = array->compare(min_ptr, mid_ptr); // Returns 1 if min is larger than min. -1 if smaller.
+    int mid_max = array->compare(mid_ptr, max_ptr); // Returns 1 if mid is larger than max. -1 if smaller.
+    int min_max = array->compare(min_ptr, max_ptr); // Returns 1 if min is larger than max. -1 if smaller.
+
+    // if((mid >= max && mid <= min) || (mid >= min && mid <= max)
+    if((mid_max >=0 && min_mid >= 0) || (min_mid <= 0 && mid_max <= 0))
+    {
+        return mid;
+    }
+    // if((min <= mid && min >= max) || min >= mid && min <= max)
+    else if((min_mid <= 0 && min_max >= 0) || (min_mid >= 0 && min_max <= 0))
+    {
+         return min;
+    }
+
+    return max;
+}
 ```
 
 ## Partition:
+An important part of the Quicksort algorithm is the partitioning of the array of elements. Unlike Mergesort, quicksort creates 3 sub arrays in-place. It does not create extra arrays.
 
 ```C
 int partition(qs_t* array, int min, int max);
