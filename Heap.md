@@ -1,5 +1,5 @@
 # Heap Implementation:
-This page discusses the particulars of my implementation of the heap data structure.
+This page discusses the particulars of my [implementation] (https://github.com/kakaman/C-Templates/tree/master/Heap) of the heap data structure.
 My heap is originally based on the pseudocode written in the wikipedia article about [Heaps](http://en.wikipedia.org/wiki/Heap_(data_structure)).
 
 ## The Heap structure
