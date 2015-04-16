@@ -148,7 +148,7 @@ int quicksort(qs_t* array, int min, int max)
 ```
 
 ## Examples:
-
+The following are examples of functions that are given by the client to sort the array.
 ###Sort min:
 
 ```C
