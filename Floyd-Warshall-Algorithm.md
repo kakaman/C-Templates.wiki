@@ -1,10 +1,10 @@
-# Floyd-Warhall Algorithm
+# Floyd-Warshall Algorithm
 
-This is my implementaion of the Floyd-Warhall shortest path algorithm. It is based on the pseudocode written at Wikipedia's description.
+This is my implementaion of the Floyd-Warshall shortest path algorithm. It is based on the pseudocode written at the [Floys-Warshall] (http://en.wikipedia.org/wiki/Floyd%E2%80%93Warshall_algorithm) wikipedia page.
 My implementation is based on the [Graph] (https://github.com/kakaman/C-Templates/wiki/Graph) and [Disjoint Sets] (https://github.com/kakaman/C-Templates/wiki/Disjoint-Sets) data structures. 
 Descriptions for those can be found in their respective wiki pages.
 
-The Floyd-Warhall algorithm is unique in its approach to finding/seting edge weights. A 2D integer array of size |V| x |V| represents the distance to of each edge. Initially the array is set to infinity. However, the edges representing self-loops are set to 0.
+The Floyd-Warshall algorithm is unique in its approach to finding/seting edge weights. A 2D integer array of size |V| x |V| represents the distance to of each edge. Initially the array is set to infinity. However, the edges representing self-loops are set to 0.
 ```C
     int distance = calloc(num_vertices, sizeof(int*));
     for(int i = 0; i < num_vertices; i++)
